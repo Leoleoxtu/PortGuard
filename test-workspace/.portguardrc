@@ -1,0 +1,5 @@
+{
+    "safePorts": [443],
+    "exclude": ["test", "docs"],
+    "defaultSecurityLevel": "high"
+}

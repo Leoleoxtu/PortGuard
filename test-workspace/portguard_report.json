@@ -1,0 +1,396 @@
+[
+  {
+    "name": "db",
+    "type": "database",
+    "port": 40188,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/docker-compose.yml",
+    "description": "Docker Compose service: db",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "web",
+    "type": "api",
+    "port": 24614,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/docker-compose.yml",
+    "description": "Docker Compose service: web",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "web",
+    "type": "api",
+    "port": 38567,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/docker-compose.yml",
+    "description": "Docker Compose service: web",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "redis",
+    "type": "cache",
+    "port": 58809,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/docker-compose.yml",
+    "description": "Docker Compose service: redis",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "DB_PORT",
+    "type": "other",
+    "port": 30873,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.env",
+    "line": 2,
+    "rawContent": "DB_PORT=30873",
+    "description": "Environment variable: DB_PORT",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "API_PORT",
+    "type": "other",
+    "port": 20374,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.env",
+    "line": 3,
+    "rawContent": "API_PORT=20374",
+    "description": "Environment variable: API_PORT",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "METRICS_PORT",
+    "type": "other",
+    "port": 9090,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.env",
+    "line": 4,
+    "rawContent": "METRICS_PORT=9090",
+    "description": "Environment variable: METRICS_PORT",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "db",
+    "type": "database",
+    "port": 5432,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-14-814Z/docker-compose.yml",
+    "description": "Docker Compose service: db",
+    "vulnerabilities": [
+      "CVE-2020-25695",
+      "CVE-2019-9193"
+    ],
+    "riskScore": 80,
+    "riskLevel": "Critical"
+  },
+  {
+    "name": "web",
+    "type": "api",
+    "port": 80,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-14-814Z/docker-compose.yml",
+    "description": "Docker Compose service: web",
+    "vulnerabilities": [],
+    "riskScore": 90,
+    "riskLevel": "Critical"
+  },
+  {
+    "name": "web",
+    "type": "api",
+    "port": 8080,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-14-814Z/docker-compose.yml",
+    "description": "Docker Compose service: web",
+    "vulnerabilities": [
+      "CVE-2020-1938"
+    ],
+    "riskScore": 60,
+    "riskLevel": "Moderate"
+  },
+  {
+    "name": "redis",
+    "type": "cache",
+    "port": 6379,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-14-814Z/docker-compose.yml",
+    "description": "Docker Compose service: redis",
+    "vulnerabilities": [
+      "CVE-2021-32626",
+      "CVE-2021-32627",
+      "CVE-2021-32628"
+    ],
+    "riskScore": 100,
+    "riskLevel": "Critical"
+  },
+  {
+    "name": "DB_PORT",
+    "type": "other",
+    "port": 5432,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-14-814Z/.env",
+    "line": 2,
+    "rawContent": "DB_PORT=5432",
+    "description": "Environment variable: DB_PORT",
+    "vulnerabilities": [
+      "CVE-2020-25695",
+      "CVE-2019-9193"
+    ],
+    "riskScore": 80,
+    "riskLevel": "Critical"
+  },
+  {
+    "name": "API_PORT",
+    "type": "other",
+    "port": 8080,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-14-814Z/.env",
+    "line": 3,
+    "rawContent": "API_PORT=8080",
+    "description": "Environment variable: API_PORT",
+    "vulnerabilities": [
+      "CVE-2020-1938"
+    ],
+    "riskScore": 60,
+    "riskLevel": "Moderate"
+  },
+  {
+    "name": "METRICS_PORT",
+    "type": "other",
+    "port": 9090,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-14-814Z/.env",
+    "line": 4,
+    "rawContent": "METRICS_PORT=9090",
+    "description": "Environment variable: METRICS_PORT",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "db",
+    "type": "database",
+    "port": 60101,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-11-109Z/docker-compose.yml",
+    "description": "Docker Compose service: db",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "web",
+    "type": "api",
+    "port": 50715,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-11-109Z/docker-compose.yml",
+    "description": "Docker Compose service: web",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "web",
+    "type": "api",
+    "port": 20862,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-11-109Z/docker-compose.yml",
+    "description": "Docker Compose service: web",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "redis",
+    "type": "cache",
+    "port": 55292,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-11-109Z/docker-compose.yml",
+    "description": "Docker Compose service: redis",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "DB_PORT",
+    "type": "other",
+    "port": 57697,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-11-109Z/.env",
+    "line": 2,
+    "rawContent": "DB_PORT=57697",
+    "description": "Environment variable: DB_PORT",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "API_PORT",
+    "type": "other",
+    "port": 59566,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-11-109Z/.env",
+    "line": 3,
+    "rawContent": "API_PORT=59566",
+    "description": "Environment variable: API_PORT",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "METRICS_PORT",
+    "type": "other",
+    "port": 9090,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-11-109Z/.env",
+    "line": 4,
+    "rawContent": "METRICS_PORT=9090",
+    "description": "Environment variable: METRICS_PORT",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "db",
+    "type": "database",
+    "port": 59604,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-07-26-928Z/docker-compose.yml",
+    "description": "Docker Compose service: db",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "web",
+    "type": "api",
+    "port": 64672,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-07-26-928Z/docker-compose.yml",
+    "description": "Docker Compose service: web",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "web",
+    "type": "api",
+    "port": 33290,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-07-26-928Z/docker-compose.yml",
+    "description": "Docker Compose service: web",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "redis",
+    "type": "cache",
+    "port": 59026,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-07-26-928Z/docker-compose.yml",
+    "description": "Docker Compose service: redis",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "db",
+    "type": "database",
+    "port": 57945,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-08-22-373Z/docker-compose.yml",
+    "description": "Docker Compose service: db",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "web",
+    "type": "api",
+    "port": 55162,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-08-22-373Z/docker-compose.yml",
+    "description": "Docker Compose service: web",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "web",
+    "type": "api",
+    "port": 29364,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-08-22-373Z/docker-compose.yml",
+    "description": "Docker Compose service: web",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "redis",
+    "type": "cache",
+    "port": 59091,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-08-22-373Z/docker-compose.yml",
+    "description": "Docker Compose service: redis",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "DB_PORT",
+    "type": "other",
+    "port": 63682,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-08-22-373Z/.env",
+    "line": 2,
+    "rawContent": "DB_PORT=63682",
+    "description": "Environment variable: DB_PORT",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "API_PORT",
+    "type": "other",
+    "port": 47249,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-08-22-373Z/.env",
+    "line": 3,
+    "rawContent": "API_PORT=47249",
+    "description": "Environment variable: API_PORT",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "METRICS_PORT",
+    "type": "other",
+    "port": 9090,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-08-22-373Z/.env",
+    "line": 4,
+    "rawContent": "METRICS_PORT=9090",
+    "description": "Environment variable: METRICS_PORT",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "DB_PORT",
+    "type": "other",
+    "port": 36048,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-07-26-928Z/.env",
+    "line": 2,
+    "rawContent": "DB_PORT=36048",
+    "description": "Environment variable: DB_PORT",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "API_PORT",
+    "type": "other",
+    "port": 51395,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-07-26-928Z/.env",
+    "line": 3,
+    "rawContent": "API_PORT=51395",
+    "description": "Environment variable: API_PORT",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  },
+  {
+    "name": "METRICS_PORT",
+    "type": "other",
+    "port": 9090,
+    "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-07-26-928Z/.env",
+    "line": 4,
+    "rawContent": "METRICS_PORT=9090",
+    "description": "Environment variable: METRICS_PORT",
+    "vulnerabilities": [],
+    "riskScore": 0,
+    "riskLevel": "Safe"
+  }
+]

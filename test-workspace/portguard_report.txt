@@ -1,0 +1,260 @@
+PortGuard Pro Security Report
+=============================
+
+Service: db
+  Type: database
+  Port: 40188
+  File: /home/leox7/vs-code-plugin/test-workspace/docker-compose.yml
+  Risk Level: Safe (Score: 0)
+
+Service: web
+  Type: api
+  Port: 24614
+  File: /home/leox7/vs-code-plugin/test-workspace/docker-compose.yml
+  Risk Level: Safe (Score: 0)
+
+Service: web
+  Type: api
+  Port: 38567
+  File: /home/leox7/vs-code-plugin/test-workspace/docker-compose.yml
+  Risk Level: Safe (Score: 0)
+
+Service: redis
+  Type: cache
+  Port: 58809
+  File: /home/leox7/vs-code-plugin/test-workspace/docker-compose.yml
+  Risk Level: Safe (Score: 0)
+
+Service: db
+  Type: database
+  Port: 59604
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-07-26-928Z/docker-compose.yml
+  Risk Level: Safe (Score: 0)
+
+Service: web
+  Type: api
+  Port: 64672
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-07-26-928Z/docker-compose.yml
+  Risk Level: Safe (Score: 0)
+
+Service: web
+  Type: api
+  Port: 33290
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-07-26-928Z/docker-compose.yml
+  Risk Level: Safe (Score: 0)
+
+Service: redis
+  Type: cache
+  Port: 59026
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-07-26-928Z/docker-compose.yml
+  Risk Level: Safe (Score: 0)
+
+Service: DB_PORT
+  Type: other
+  Port: 36048
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-07-26-928Z/.env
+  Risk Level: Safe (Score: 0)
+
+Service: API_PORT
+  Type: other
+  Port: 51395
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-07-26-928Z/.env
+  Risk Level: Safe (Score: 0)
+
+Service: METRICS_PORT
+  Type: other
+  Port: 9090
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-07-26-928Z/.env
+  Risk Level: Safe (Score: 0)
+
+Service: db
+  Type: database
+  Port: 31053
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-14-814Z/docker-compose.yml
+  Risk Level: Safe (Score: 0)
+
+Service: web
+  Type: api
+  Port: 49438
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-14-814Z/docker-compose.yml
+  Risk Level: Safe (Score: 0)
+
+Service: web
+  Type: api
+  Port: 25876
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-14-814Z/docker-compose.yml
+  Risk Level: Safe (Score: 0)
+
+Service: redis
+  Type: cache
+  Port: 43729
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-14-814Z/docker-compose.yml
+  Risk Level: Safe (Score: 0)
+
+Service: DB_PORT
+  Type: other
+  Port: 5432
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-32-21-798Z/.env
+  Risk Level: Critical (Score: 80)
+  Vulnerabilities: CVE-2020-25695, CVE-2019-9193
+
+Service: API_PORT
+  Type: other
+  Port: 8080
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-32-21-798Z/.env
+  Risk Level: Moderate (Score: 60)
+  Vulnerabilities: CVE-2020-1938
+
+Service: METRICS_PORT
+  Type: other
+  Port: 9090
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-32-21-798Z/.env
+  Risk Level: Safe (Score: 0)
+
+Service: db
+  Type: database
+  Port: 5432
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-32-21-798Z/docker-compose.yml
+  Risk Level: Critical (Score: 80)
+  Vulnerabilities: CVE-2020-25695, CVE-2019-9193
+
+Service: web
+  Type: api
+  Port: 80
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-32-21-798Z/docker-compose.yml
+  Risk Level: Critical (Score: 90)
+
+Service: web
+  Type: api
+  Port: 8080
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-32-21-798Z/docker-compose.yml
+  Risk Level: Moderate (Score: 60)
+  Vulnerabilities: CVE-2020-1938
+
+Service: redis
+  Type: cache
+  Port: 6379
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-32-21-798Z/docker-compose.yml
+  Risk Level: Critical (Score: 100)
+  Vulnerabilities: CVE-2021-32626, CVE-2021-32627, CVE-2021-32628
+
+Service: db
+  Type: database
+  Port: 60101
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-11-109Z/docker-compose.yml
+  Risk Level: Safe (Score: 0)
+
+Service: web
+  Type: api
+  Port: 50715
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-11-109Z/docker-compose.yml
+  Risk Level: Safe (Score: 0)
+
+Service: web
+  Type: api
+  Port: 20862
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-11-109Z/docker-compose.yml
+  Risk Level: Safe (Score: 0)
+
+Service: redis
+  Type: cache
+  Port: 55292
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-11-109Z/docker-compose.yml
+  Risk Level: Safe (Score: 0)
+
+Service: DB_PORT
+  Type: other
+  Port: 57697
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-11-109Z/.env
+  Risk Level: Safe (Score: 0)
+
+Service: API_PORT
+  Type: other
+  Port: 59566
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-11-109Z/.env
+  Risk Level: Safe (Score: 0)
+
+Service: METRICS_PORT
+  Type: other
+  Port: 9090
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-11-109Z/.env
+  Risk Level: Safe (Score: 0)
+
+Service: DB_PORT
+  Type: other
+  Port: 53620
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-14-814Z/.env
+  Risk Level: Safe (Score: 0)
+
+Service: API_PORT
+  Type: other
+  Port: 22498
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-14-814Z/.env
+  Risk Level: Safe (Score: 0)
+
+Service: METRICS_PORT
+  Type: other
+  Port: 9090
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-14-14-814Z/.env
+  Risk Level: Safe (Score: 0)
+
+Service: DB_PORT
+  Type: other
+  Port: 30873
+  File: /home/leox7/vs-code-plugin/test-workspace/.env
+  Risk Level: Safe (Score: 0)
+
+Service: API_PORT
+  Type: other
+  Port: 20374
+  File: /home/leox7/vs-code-plugin/test-workspace/.env
+  Risk Level: Safe (Score: 0)
+
+Service: METRICS_PORT
+  Type: other
+  Port: 9090
+  File: /home/leox7/vs-code-plugin/test-workspace/.env
+  Risk Level: Safe (Score: 0)
+
+Service: db
+  Type: database
+  Port: 57945
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-08-22-373Z/docker-compose.yml
+  Risk Level: Safe (Score: 0)
+
+Service: web
+  Type: api
+  Port: 55162
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-08-22-373Z/docker-compose.yml
+  Risk Level: Safe (Score: 0)
+
+Service: web
+  Type: api
+  Port: 29364
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-08-22-373Z/docker-compose.yml
+  Risk Level: Safe (Score: 0)
+
+Service: redis
+  Type: cache
+  Port: 59091
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-08-22-373Z/docker-compose.yml
+  Risk Level: Safe (Score: 0)
+
+Service: DB_PORT
+  Type: other
+  Port: 63682
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-08-22-373Z/.env
+  Risk Level: Safe (Score: 0)
+
+Service: API_PORT
+  Type: other
+  Port: 47249
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-08-22-373Z/.env
+  Risk Level: Safe (Score: 0)
+
+Service: METRICS_PORT
+  Type: other
+  Port: 9090
+  File: /home/leox7/vs-code-plugin/test-workspace/.portguard_backup/2026-01-07T11-08-22-373Z/.env
+  Risk Level: Safe (Score: 0)
+

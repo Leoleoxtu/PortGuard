@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Initial Scan Result",
+        "port": 5432,
+        "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/docker-compose.yml",
+        "riskLevel": "Critical",
+        "riskScore": 90,
+        "vulnerabilities": [
+            "CVE-2024-XXXX"
+        ]
+    },
+    {
+        "name": "Initial Scan Result",
+        "port": 80,
+        "sourceFile": "/home/leox7/vs-code-plugin/test-workspace/docker-compose.yml",
+        "riskLevel": "Critical",
+        "riskScore": 95,
+        "vulnerabilities": []
+    }
+]

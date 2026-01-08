@@ -1,0 +1,102 @@
+{
+  "name": "portguard-pro",
+  "displayName": "PortGuard Pro",
+  "description": "Securely manage and scan network ports in your workspace.",
+  "version": "0.0.1",
+  "publisher": "portguard",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/portguard/portguard-pro"
+  },
+  "engines": {
+    "vscode": "^1.96.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "*"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "portguard-explorer",
+          "title": "PortGuard",
+          "icon": "media/shield-icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "portguard-explorer": [
+        {
+          "id": "portguard.risks",
+          "name": "Risky Services",
+          "icon": "media/shield-icon.svg"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "portguard.mainMenu",
+        "title": "PortGuard: Main Menu"
+      },
+      {
+        "command": "portguard.scan",
+        "title": "$(search) Scan Ports",
+        "category": "PortGuard"
+      },
+      {
+        "command": "portguard.apply",
+        "title": "$(shield) Apply Fixes",
+        "category": "PortGuard"
+      },
+      {
+        "command": "portguard.report",
+        "title": "$(graph) Generate Report",
+        "category": "PortGuard"
+      },
+      {
+        "command": "portguard.fixOne",
+        "title": "PortGuard: Fix One Service"
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "portguard.scan"
+        },
+        {
+          "command": "portguard.apply"
+        },
+        {
+          "command": "portguard.report"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run package",
+    "package": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/node": "20.x",
+    "@types/vscode": "^1.96.0",
+    "@typescript-eslint/eslint-plugin": "^8.17.0",
+    "@typescript-eslint/parser": "^8.17.0",
+    "@vscode/test-cli": "^0.0.10",
+    "@vscode/test-electron": "^2.4.1",
+    "eslint": "^9.16.0",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "js-yaml": "^4.1.1"
+  }
+}

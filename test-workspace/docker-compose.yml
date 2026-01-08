@@ -1,0 +1,19 @@
+version: '3.8'
+services:
+  db:
+    image: postgres:13
+    ports:
+      - "40188:40188" # Standard, potentially risky if exposed
+    environment:
+      POSTGRES_PASSWORD: example
+  
+  web:
+    build: .
+    ports:
+      - "24614:24614" # Unencrypted, risky in finance
+      - "38567:38567" # Unencrypted
+  
+  redis:
+    image: redis:alpine
+    ports:
+      - "58809:58809" # Standard DB port
